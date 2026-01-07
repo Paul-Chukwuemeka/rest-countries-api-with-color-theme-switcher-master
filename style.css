@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100%;
+  min-height: 100dvh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(0, 0%, 99%);
+  font-family: "Nunito Sans", sans-serif;
+  color: hsl(200, 15%, 8%);
+}
+
+header {
+  background-color: white;
+  box-shadow: 0px 0px 10px rgba(128, 128, 128, 0.448);
+  display: flex;
+  padding: 20px;
+  justify-content: space-between;
+
+  h1 {
+    font-weight: 700;
+    font-size: 25px;
+  }
+
+  button {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: inherit;
+  }
+}
+
+.dark {
+  background-color: hsl(207, 26%, 17%);
+  color: white;
+
+  header {
+    background-color: hsl(209, 23%, 22%);
+    box-shadow: 0px 0px 10px hsla(208, 23%, 22%, 0.475);
+  }
+}
+
+main {
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  flex: 1;
+}
+
+.top {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+form {
+  width: 400px;
+  padding: 5px 10px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 5px;
+  color: hsl(0, 0%, 50%);
+  box-shadow: 0px 0px 10px rgba(128, 128, 128, 0.383);
+
+  input {
+    font-size: 18px;
+    color: inherit;
+    border: none;
+    outline: none;
+    background-color: inherit;
+    flex: 1;
+  }
+}
+
+.filter {
+  width: 160px;
+  height: 40px;
+  box-shadow: 0px 0px 10px rgba(128, 128, 128, 0.383);
+  border-radius: 5px;
+}
+
+
+
+.content{
+    height: fit-content;
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.country{
+    padding: 10px;
+    width: 350px;
+    height: 400px;
+    box-shadow: 0 0 10px gainsboro;
+
+    img{
+        width: 100%;
+        border: solid 1px;
+    }
+}
